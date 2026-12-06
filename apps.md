@@ -135,7 +135,7 @@ description: Gateway for browser-based applications and software tools developed
       </div>
       <h2><a href="https://jwkunz.github.io/Unit-ed/">Unit-ed</a></h2>
       <p>An engineering-style unit converter with 79 measurement families across 9 domains, from everyday length, mass, and temperature to fluids, heat, electricity, magnetism, and radiology. A three-step wizard walks you through picking a converter, entering a value and source unit, and viewing all converted output units at once with filtering, adjustable precision, and tap-to-copy. It runs entirely on your device, works offline, and is available in the browser and as an Android app built from the same page.</p>
-      <p><a href="https://github.com/jwkunz/Unit-ed">View on GitHub</a></p>
+      <p><a href="https://github.com/jwkunz/Unit-ed">View on GitHub</a> &middot; <a href="https://github.com/jwkunz/Unit-ed/releases/latest">Android APK</a></p>
     </article>
 
     <article class="gallery-item">
