@@ -127,6 +127,18 @@ description: Gateway for browser-based applications and software tools developed
     </article>
 
     <article class="gallery-item">
+      <img class="gallery-image" src="{{ '/assets/portfolio/unit-ed/unit-ed-screenshot.png' | relative_url }}" alt="Unit-ed: three-step unit conversion wizard with category filters, search bar, and converter cards">
+      <div class="gallery-meta">
+        <span class="tag">Web app</span>
+        <span class="tag">Android app</span>
+        <span class="tag">Unit converter</span>
+      </div>
+      <h2><a href="https://jwkunz.github.io/Unit-ed/">Unit-ed</a></h2>
+      <p>An engineering-style unit converter with 79 measurement families across 9 domains, from everyday length, mass, and temperature to fluids, heat, electricity, magnetism, and radiology. A three-step wizard walks you through picking a converter, entering a value and source unit, and viewing all converted output units at once with filtering, adjustable precision, and tap-to-copy. It runs entirely on your device, works offline, and is available in the browser and as an Android app built from the same page.</p>
+      <p><a href="https://github.com/jwkunz/Unit-ed">View on GitHub</a></p>
+    </article>
+
+    <article class="gallery-item">
       <img class="gallery-image" src="{{ '/assets/portfolio/web-calculators/web-calculators-screenshot.png' | relative_url }}" alt="Web Calculators landing page listing the Discrete Time Fourier Transform Viewer and the Plot and Integration Calculator">
       <div class="gallery-meta">
         <span class="tag">Web app</span>
